@@ -14,6 +14,8 @@ pytest
 ruff check src tests
 ruff format --check src tests
 mypy
+python -m pip install --upgrade 'setuptools>=84.1.0'
+python -m pip_audit --skip-editable --progress-spinner off
 ```
 
 The default tests use a fake client and need no OpenSearch service. The live integration test skips
