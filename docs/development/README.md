@@ -23,10 +23,10 @@ when `ORBIT_OPENSEARCH_URL` is absent. When enabled, it creates and deletes a ra
 use a disposable cluster and narrowly scoped credentials. Remote targets require the explicit
 `ORBIT_OPENSEARCH_ALLOW_REMOTE_TESTS=1` opt-in.
 
-The current local quality matrix passes on CPython 3.11, 3.12, 3.13, and 3.14: 7 fake-client tests
-pass on each interpreter, and the opt-in live OpenSearch test is skipped when no endpoint is
-configured. Ruff lint and format checks, strict mypy, and wheel/sdist builds also pass for each
-version. These are local checks, not hosted CI evidence.
+The fake-client suite covers request translation, pagination, response validation, errors, and
+client lifecycle. It does not establish OpenSearch server behavior. The opt-in live test exercises
+the configured service when enabled. Use hosted workflow results for CI status and record the
+server and client versions when reporting a live integration run.
 
 ## Contribution guidance
 
