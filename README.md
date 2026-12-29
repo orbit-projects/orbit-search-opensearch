@@ -1,12 +1,8 @@
 # Orbit OpenSearch
 
-`orbit-search-opensearch` is the optional OpenSearch adapter for `orbit-search`. Install the capability
-and this provider explicitly:
-
-```bash
-# Run from the Orbit workspace root after checking out these sibling repositories.
-python -m pip install -e ./orbit-search -e './orbit-search-opensearch[opensearch]'
-```
+`orbit-search-opensearch` is the optional OpenSearch adapter for `orbit-search`. Install the adapter
+with its `opensearch` extra in an environment where the matching `orbit-search` dependency is
+available.
 
 ```python
 from orbit_search_opensearch import OpenSearchStore
@@ -44,7 +40,10 @@ closure; the provider APIs and lifecycle are owned by this package.
 
 ## Documentation
 
-The package-specific guides cover [architecture](docs/architecture/overview.md), [operations and security](docs/operations/README.md), and [development](docs/development/README.md), with [security guidance](docs/security/overview.md). The [documentation index](docs/README.md) links to the full package overview and project policies.
+Read the [architecture](docs/architecture/overview.md),
+[operations and security](docs/operations/README.md), and
+[development](docs/development/README.md) guides. The [security guide](docs/security/overview.md)
+covers deployment controls. The [documentation index](docs/README.md) links to project policies.
 
 See the [changelog](CHANGELOG.md) for release history.
 

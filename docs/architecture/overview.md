@@ -58,7 +58,7 @@ Declared dependencies do not mean that optional providers or services are bundle
 
 ## Implementation layout
 
-Representative implementation files in this checkout:
+Implementation is concentrated in these modules:
 
 - `src/orbit_search_opensearch/__init__.py`
 - `src/orbit_search_opensearch/store.py`

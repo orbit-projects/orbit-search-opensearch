@@ -5,10 +5,9 @@ which versions have actually been exercised in CI.
 
 ## Local checks
 
-From this repository in the Orbit workspace:
+From this repository, in an environment where the declared `orbit-search` dependency is available:
 
 ```bash
-python -m pip install -e ../orbit-search
 python -m pip install -e '.[dev,opensearch]'
 pytest
 ruff check src tests
