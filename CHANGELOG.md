@@ -5,6 +5,7 @@ the provider-neutral query contract is maintained by `orbit-search`.
 
 ## Unreleased
 
+- Remove workspace-specific sibling checkout instructions from public docs.
 - Remove local test and build results from public documentation; hosted CI and live-service checks
   are reported separately.
 - Initial release notes for the OpenSearch adapter, including bounded PIT and `search_after`
