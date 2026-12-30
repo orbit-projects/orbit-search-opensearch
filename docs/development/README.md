@@ -38,11 +38,11 @@ production validation.
 
 ## Release readiness
 
-Before publication, align the alpha version and supported CPython 3.11–3.14 range in
-`pyproject.toml`, `CHANGELOG.md`, and release notes. Inspect the wheel and source distribution for
-the adapter, optional OpenSearch extra, license, typing marker, and dependency metadata. Verify the
-async client and OpenSearch server support range against the vendor's current compatibility policy
-and list the combinations actually exercised.
+Before publication, align the package version and supported CPython 3.11–3.14 range in the release
+metadata and notes. Inspect both distribution archives for the adapter, optional OpenSearch
+dependency, license, typing marker, and dependency metadata. Verify the async client and OpenSearch
+server support range against the vendor's current compatibility policy and list the combinations
+actually exercised.
 
 Review query translation and cursor behavior. Confirm portable full-text and exact filters map to
 parameterized Query DSL; pages remain at most 100 hits; PIT plus `search_after` produces the
